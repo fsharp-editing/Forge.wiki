@@ -4,5 +4,5 @@ Adds reference (framework / GAC) to given project.
 
 ### Options
 
-* `--project <string>` - Name of the project.
+* `--project <string>` - Path of the project.
 * `--name <string>` - Name of the reference.

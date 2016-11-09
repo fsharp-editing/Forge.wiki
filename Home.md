@@ -10,28 +10,22 @@
 * [new project](https://github.com/fsharp-editing/Forge/wiki/new-project)
 * [new file](https://github.com/fsharp-editing/Forge/wiki/new-file)
 * [new solution](https://github.com/fsharp-editing/Forge/wiki/new-solution)
-
 * [add file](https://github.com/fsharp-editing/Forge/wiki/add-file)
 * [add reference](https://github.com/fsharp-editing/Forge/wiki/add-reference)
 * [add project](https://github.com/fsharp-editing/Forge/wiki/add-project)
-
 * remove file
 * remove reference
 * remove project
 * remove folder
-
 * rename file
 * rename project
 * rename folder
-
 * list files
 * list projects
 * list references
 * list projectReferences
 * list templates
-
 * move file
-
 * refresh
 * update
 * help

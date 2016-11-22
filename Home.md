@@ -31,7 +31,7 @@
 * help
 
 ### Advanced Features
- *[Aliases](https://github.com/fsharp-editing/Forge/wiki/aliases)
+ * [Aliases](https://github.com/fsharp-editing/Forge/wiki/aliases)
 
 ### Contributing
 

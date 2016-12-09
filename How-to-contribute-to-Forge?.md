@@ -39,6 +39,7 @@ Checkout master and create a branch.
 `git checkout -b yourbranchname`
 
 Make your changes, commit it locally and push it to your fork.
+
 `git add ...`
 
 `git commit -m 'descirption of commit here'`

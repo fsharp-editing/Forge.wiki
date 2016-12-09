@@ -8,7 +8,7 @@ In order to do that, you need to set up the project first.
 A fork is a copy of a repository and allowes you to contribute safely to Forge.
 You can create a fork by clicking the matching button in the repository.
 
-![fork button](http://selketjah.github.io/public/images/fork.PNG)
+![Fork button](http://selketjah.github.io/public/images/fork.PNG)
 
 ## Clone your fork
 

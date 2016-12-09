@@ -69,6 +69,7 @@ If you are not on your local master branch, checkout master
 Merge the changes made to the upstream branch into your local branch and push it to your fork's remote branch.
 
 `git merge upstream/master`
+
 `git push origin master`
 
 # Where to start?

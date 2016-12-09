@@ -40,7 +40,9 @@ Checkout master and create a branch.
 
 Make your changes, commit it locally and push it to your fork.
 `git add ...`
+
 `git commit -m 'descirption of commit here'`
+
 `git push --set-upstream origin yourbranchname`
 
 ## Create a pull request

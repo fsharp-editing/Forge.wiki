@@ -27,11 +27,8 @@ Add Forge to your current configuration
 If you list the current configuration again, you will see that the upstream repository has been added to your configuration.
 
 `origin  https://github.com/your_username/Forge.git (fetch)
-
 origin  https://github.com/your_username/Forge.git (push)
-
 upstream        https://github.com/fsharp-editing/Forge.git (fetch)
-
 upstream        https://github.com/fsharp-editing/Forge.git (push)`
 
 _origin_ is your forked remote repository.

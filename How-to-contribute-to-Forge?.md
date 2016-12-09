@@ -28,13 +28,18 @@ If you list the current configuration again, you will see that the upstream repo
 
 `
 origin  https://github.com/your_username/Forge.git (fetch)
+
 origin  https://github.com/your_username/Forge.git (push)
+
 upstream        https://github.com/fsharp-editing/Forge.git (fetch)
+
 upstream        https://github.com/fsharp-editing/Forge.git (push)
 `
 
-_origin_ is your forked remote repository
+_origin_ is your forked remote repository.
+
 _upstream_ is the original remote repository
+
 # Contributing
 
 ## Create a branch and push it to your fork

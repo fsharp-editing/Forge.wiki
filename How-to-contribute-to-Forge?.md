@@ -12,6 +12,10 @@ You can create a fork by clicking the matching button in the repository.
 
 ## Clone your fork
 
+If you go back to your profile, you will see that a copy of Forge was added to your personal repositories. Clone your copy of Forge locally.
+
+`git clone https://github.com/yourusername/Forge.git`
+
 
 
 # Contributing

@@ -34,6 +34,15 @@ _upstream_ is the original remote repository
 
 ## Create a branch and push it to your fork
 
+Checkout master and create a branch.
+
+`git checkout -b yourbranchname`
+
+Make your changes, commit it locally and push it to your fork.
+'git add ...'
+'git commit -m 'descirption of commit here''
+'git push --set-upstream origin yourbranchname'
+
 ## Create a pull request
 
 Now you can create a pull request to have your changes merged. Go to your fork and click the button 'new pull request'.

@@ -13,7 +13,7 @@
 * [add file](https://github.com/fsharp-editing/Forge/wiki/add-file)
 * [add reference](https://github.com/fsharp-editing/Forge/wiki/add-reference)
 * [add project](https://github.com/fsharp-editing/Forge/wiki/add-project)
-* remove file
+* [remove file](https://github.com/fsharp-editing/Forge/wiki/remove-file)
 * remove reference
 * remove project
 * remove folder

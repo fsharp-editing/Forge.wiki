@@ -6,3 +6,6 @@ Adds reference (framework / GAC) to given project.
 
 * `--project <string>` - Path of the project.
 * `--name <string>` - Name of the reference.
+
+### Example
+`forge add reference -n System.Numerics -p src/SampleProj/SampleProj.fsproj`

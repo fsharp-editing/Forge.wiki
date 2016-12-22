@@ -6,3 +6,6 @@ Adds project reference to the project.
 
 * `--name <string>` - Project reference path.
 * `--project <string>` - Path to project to which reference will be added.
+
+### Example
+`forge add project -n src/SampleProj/SampleProj.fsproj -p test/TestProj/TestProj.fsproj`

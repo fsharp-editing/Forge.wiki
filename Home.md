@@ -23,7 +23,7 @@
 * [list files](https://github.com/fsharp-editing/Forge/wiki/list-files)
 * list projects
 * [list references](https://github.com/fsharp-editing/Forge/wiki/list-references)
-* list projectReferences
+* [list projectReferences](https://github.com/fsharp-editing/Forge/wiki/list-projectReferences)
 * list templates
 * move file
 * refresh

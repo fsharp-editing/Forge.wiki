@@ -11,3 +11,6 @@ Adds file to the project.
 * `--build-action <string>` - Build action which will be set in project file (None, Compile, Content etc.)
 * `--above <string>` - Puts file above this file, optional.
 * `--below <string>` - Puts file below this file, optional.
+
+### Example
+`forge add file -p src/SampleProj/SampleProj.fsproj -n src/SampleProj/SampleFile.fs`

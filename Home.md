@@ -28,7 +28,7 @@
 * [move file](https://github.com/fsharp-editing/Forge/wiki/move-file)
 * [refresh](https://github.com/fsharp-editing/Forge/wiki/refresh)
 * update
-* help
+* [help](https://github.com/fsharp-editing/Forge/wiki/help)
 
 ### Advanced Features
  * [Aliases](https://github.com/fsharp-editing/Forge/wiki/aliases)

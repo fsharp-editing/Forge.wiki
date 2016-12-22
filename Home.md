@@ -17,7 +17,7 @@
 * [remove reference](https://github.com/fsharp-editing/Forge/wiki/remove-reference)
 * [remove project](https://github.com/fsharp-editing/Forge/wiki/remove-project)
 * [remove folder](https://github.com/fsharp-editing/Forge/wiki/remove-folder)
-* rename file
+* [rename file](https://github.com/fsharp-editing/Forge/wiki/rename-file)
 * rename project
 * rename folder
 * list files

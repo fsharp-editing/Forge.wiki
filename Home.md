@@ -19,7 +19,7 @@
 * [remove folder](https://github.com/fsharp-editing/Forge/wiki/remove-folder)
 * [rename file](https://github.com/fsharp-editing/Forge/wiki/rename-file)
 * [rename project](https://github.com/fsharp-editing/Forge/wiki/rename-project)
-* rename folder
+* [rename folder](https://github.com/fsharp-editing/Forge/wiki/rename-folder)
 * list files
 * list projects
 * list references

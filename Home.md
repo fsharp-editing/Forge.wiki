@@ -22,7 +22,7 @@
 * [rename folder](https://github.com/fsharp-editing/Forge/wiki/rename-folder)
 * [list files](https://github.com/fsharp-editing/Forge/wiki/list-files)
 * list projects
-* list references
+* [list references](https://github.com/fsharp-editing/Forge/wiki/list-references)
 * list projectReferences
 * list templates
 * move file

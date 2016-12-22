@@ -20,7 +20,7 @@
 * [rename file](https://github.com/fsharp-editing/Forge/wiki/rename-file)
 * [rename project](https://github.com/fsharp-editing/Forge/wiki/rename-project)
 * [rename folder](https://github.com/fsharp-editing/Forge/wiki/rename-folder)
-* list files
+* [list files](https://github.com/fsharp-editing/Forge/wiki/list-files)
 * list projects
 * list references
 * list projectReferences

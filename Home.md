@@ -35,6 +35,6 @@
 
 ### Contributing
 
-* [How to contribute to Forge?](https://github.com/fsharp-editing/Forge/wiki/How-to-contribute-to-Forge%3F)
+* [How to contribute to Forge?](https://github.com/fsharp-editing/Forge/wiki/How-to-contribute-to-Forge)
 * How to add template to Forge?
 * Roadmap

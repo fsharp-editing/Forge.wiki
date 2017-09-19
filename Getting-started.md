@@ -22,6 +22,4 @@ Add Forge location to PATH
 
 **Forge needs to be run in root folder of your solution (place with `sln` file, root of git repository etc.)**
 
-Forge can be run in 2 different modes:
-* Interactive - just type `forge` to start it.
-* Single execution - type whole command, for example `forge new project --name Sample --dir src --template console`
+Running `forge` without any command (or with `--help` flag) will print out the help showing what commands can be used.

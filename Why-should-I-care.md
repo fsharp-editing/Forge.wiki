@@ -10,6 +10,8 @@ Forge is a command line tool that provides tasks for creating F# projects with n
 * Add, remove or order files in your existing `fsproj` files
 * Add or remove framework and project references in your existing `fsproj` files
 * Run Paket and FAKE 
+* Integration with ProjectScaffold
+* "Aliases" giving user ability to define it's own commands. Imagine running `forge build`, `forge test` etc... just like in Go, Elixir (with `mix`) or any other modern language. 
 
 ## But I already use VS, why should I care?
 
@@ -18,5 +20,4 @@ Forge is a command line tool that provides tasks for creating F# projects with n
 
 ## What is planned for the future?
 
-* Integration with ProjectScaffold
-* Adding "aliases" giving user ability to define it's own commands. Imagine running `forge build`, `forge test` etc... just like in Go, Elixir (with `mix`) or any other modern language. 
+* Solution (`sln` files) support

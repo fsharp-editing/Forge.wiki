@@ -6,7 +6,7 @@ Aliases are defined using TOML file:
 ```
 [alias]
     test='fake RunTests'
-    build-test=`fake BuildTests`
+    build-test='fake BuildTest'
 ```
 
 Keys defines new command, values define what will be executed (so for above example calling `forge test` will result in running `forge fake RunTests`.
